@@ -9,7 +9,7 @@ namespace BookStore.Book_store
     {
         override protected void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer(@"Server=.;Database=BookStoreDb;Trusted_Connection=True;");
+            optionsBuilder.UseSqlServer(@"Server=.;Database=BookStoreDb;Trusted_Connection=True;TrustServerCertificate=True;");
         }
 
         public DbSet<Book> Books { get; set; }
